@@ -259,14 +259,24 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 }
 .shots img {
   flex: none;
-  width: 420px; max-width: 82vw;
-  aspect-ratio: 16 / 9;
+  width: 240px; max-width: 62vw;
+  aspect-ratio: 9 / 16;
   object-fit: cover;
   border-radius: 14px;
   border: 1px solid var(--line);
   scroll-snap-align: center;
   background: var(--card);
 }
+.video {
+  width: 340px; max-width: 86vw;
+  aspect-ratio: 9 / 16;
+  margin: 0 auto 36px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+.video iframe { width: 100%; height: 100%; border: 0; display: block; }
 .shots-hint { text-align: center; color: var(--muted); font-size: 13px; margin-top: 6px; }
 
 @media (hover: none) {
@@ -432,15 +442,15 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
     <div class="section-head">
       <h2 data-i18n="shotsTitle">In <span>action</span></h2>
     </div>
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/QXoSD3Mo4lA?rel=0" title="Fury Force gameplay" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
     <div class="shots">
-      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/AAUr5GUmEq3pwWANiAKi2Cy1V3fmfaNSnGocFyNP4-VRXt25upX6ZcCCC49W3IiKfxLPYryIetTL5QD-h7MsZQ=w840-h472">
-      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/UkTvp9TViNw2LydM0imhJLi4bpaG8RotGtl8ve0lyG4ruBtVEheSebmAf8_ycBIPqadgVHL23D1QCzsoZAIdxg=w840-h472">
-      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/YnDWohRQei7SEnuM_dy9ohOjIqYard5uRpKQjVb2BoHEgW-VUHFL2SU0MJCpdI0KQnw25aE3p-HvpTPLwgD9qg=w840-h472">
-      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/kIkq2zbajc3j4amZBhryNgySK_cg_xKu2Y1IQx-WPhtXjMTcb18bVZIJfb6WaEGz4gE32G9CJyEvjzixeGE1dQ=w840-h472">
-      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/_4VeQCut3LS0_KWAq7mRDJnsHt1u9a9_udvZZo8AkwWH6SPcqfiKRh0S_0C3rGYN2b8YT-RbALB0a0XI9-iOaA=w840-h472">
-      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/bGK1Tlbn7CNvcWm-XPVGvp0reUEvBJPUJSf4FzQpSSVQq-pTNcVLgw1slRiQaiOj_BhepgtGAKzGDaEnCxuf-HE=w840-h472">
-      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/tEQGN1RCVSTfzAOe7DHzmxHsvIrpghKz45pDVUMHWh9rGDLUsOJYhkFKY_7GuZnU05My2zrpBJx1_3wm3Wqx=w840-h472">
-      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/ASlM9r7ALGdU7DhCoxYAHnka7oVIvVE-c343EKC-ORpGkaMZKhfpgUfySf8g72MIjfrEzk1SZH2kYBaQFyu86Q=w840-h472">
+      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/5heCmhBpJOj1xamVy_8M94wn3t1yp02i99UM2OIYhiS4GJnNdWrahuby6q-GoMrhGBAA7jufA56Ju32YdjXVMQ0=w540-h960">
+      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/_UO8Nu1DL7Ent5d6LuOnhiHV7ZtS1_UADvTOwJAs4xL_OHZmdg9_9iH2oLyZrlUuiAdBuEcI7Or9NPxKLWO36g=w540-h960">
+      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/h2_arIsb5JOfAOFJIxnwvqz7LHXpGr4NL8zFMZ-4bWraKOaHgfR1d8skh6H8XAcxtICJ0pCTTeFpXw1UAH_8fn0=w540-h960">
+      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/sPdNZMW6RJiM0pgCFkYJLoOaNqWWYNNJXJyc8X5IkrvY222_YzFHSBcc-IV40uqE46H9o_XqrG3WAfAtZV8-9A=w540-h960">
+      <img loading="lazy" alt="" src="https://play-lh.googleusercontent.com/rnOk_Qy8XkkKOq-4drF47m8Twh-pjWplNmCYJKXAWdXNLt8PROjhj-QSfk3ZTFOf_04mGprbWhT3UeFPqjzL5Q=w540-h960">
     </div>
     <p class="shots-hint" data-i18n="shotsHint">← swipe →</p>
   </div>
